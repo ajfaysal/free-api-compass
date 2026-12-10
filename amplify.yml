@@ -1,0 +1,20 @@
+# AWS Amplify Hosting build spec (Next.js, SSR).
+# Deploy: Amplify Console -> New app -> Host web app -> connect this GitHub
+# repo -> framework "Next.js - SSR" -> Amplify detects this file.
+# Free tier: 1,000 build minutes/month, 15 GB served/month, 5 GB stored/month.
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci
+    build:
+      commands:
+        - npm run build
+  artifacts:
+    baseDirectory: .next
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - node_modules/**/*

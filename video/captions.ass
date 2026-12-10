@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2,0,2,80,80,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:07.80,Default,,0,0,0,,Every list of free APIs is a graveyard.\NHalf of them need a credit card, a third died months ago.
+Dialogue: 0,0:00:07.80,0:00:15.64,Default,,0,0,0,,You only find out after an afternoon of work.\NThis is Free API Compass — a directory that checks itself.
+Dialogue: 0,0:00:15.99,0:00:27.00,Default,,0,0,0,,Here it is, live. Twenty-four free APIs, and one click\Npings every single one from the server.
+Dialogue: 0,0:00:27.00,0:00:37.95,Default,,0,0,0,,Twenty-four live, zero down — CoinGecko in about\Nsix hundred milliseconds, Kraken in about the same.
+Dialogue: 0,0:00:38.30,0:00:47.00,Default,,0,0,0,,You can shortlist up to four APIs and compare\Ntheir free tiers side by side.
+Dialogue: 0,0:00:47.00,0:00:55.94,Default,,0,0,0,,Five thousand calls a month on CoinGecko is fifty\Npercent of the free tier. Zero dollars.
+Dialogue: 0,0:00:56.29,0:01:06.00,Default,,0,0,0,,The checker caught its own dead entries while I was building it.\NNASA's famous free API was down on its shared demo key.
+Dialogue: 0,0:01:06.00,0:01:15.00,Default,,0,0,0,,So it is not in the list — Open Trivia DB is,\Nbecause it answered.
+Dialogue: 0,0:01:15.00,0:01:24.93,Default,,0,0,0,,A directory that would rather show you a red badge\Nthan a stale promise. Free API Compass — zero dollars to run.

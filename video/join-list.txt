@@ -1,0 +1,7 @@
+file 's1-intro.mp3'
+file 'sil.mp3'
+file 's2-check.mp3'
+file 'sil.mp3'
+file 's3-compare.mp3'
+file 'sil.mp3'
+file 's4-close.mp3'
