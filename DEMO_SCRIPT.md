@@ -2,7 +2,6 @@
 
 **Target length:** ≤ 3:00 (final video ~90 seconds)
 **Format:** Real screenshots of the live app at `http://localhost:3300`, slow zoom, with voiceover (Helio male voice, TTS) and on-screen captions.
-**Hackathon:** AWS Amplify Your Ideas (AWS Builder Center), category **#workplace-efficiency**
 
 > The video is assembled from real screenshots of the live app (see
 > `public/screenshots/`), not a continuous screen recording — the numbers
@@ -40,7 +39,7 @@
 **On screen:** End card.
 
 **Narration (~30 s):**
-> "The checker caught its own dead entries while I was building it. NASA's famous free API was down on its shared demo key, so it is not in the list — Open Trivia DB is, because it answered. That is the whole idea: a directory that would rather show you a red badge than a stale promise. Free API Compass — built with Next.js, deployed on the AWS Amplify free tier, and it costs zero dollars to run. Category: workplace efficiency."
+> "The checker caught its own dead entries while I was building it. NASA's famous free API was down on its shared demo key, so it is not in the list — Open Trivia DB is, because it answered. That is the whole idea: a directory that would rather show you a red badge than a stale promise. Free API Compass — built with Next.js, deployed on the AWS Amplify free tier, and it costs zero dollars to run."
 
 ---
 

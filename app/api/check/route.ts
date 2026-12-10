@@ -30,7 +30,7 @@ async function checkOne(id: string): Promise<CheckResult> {
     const res = await fetch(api.healthUrl, {
       headers: {
         Accept: "application/json",
-        "User-Agent": "Free-API-Compass/1.0 (hackathon demo; contact via GitHub ajfaysal)",
+        "User-Agent": "Free-API-Compass/1.0 (contact via GitHub ajfaysal)",
       },
       signal: AbortSignal.timeout(TIMEOUT_MS),
       redirect: "follow",

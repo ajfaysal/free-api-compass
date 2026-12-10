@@ -335,8 +335,7 @@ export default function Home() {
 
       <footer className="mt-10 border-t border-zinc-800 pt-6 text-sm text-zinc-500">
         <p>
-          Free API Compass — built for the AWS Amplify Your Ideas hackathon, category{" "}
-          <strong className="text-zinc-300">#workplace-efficiency</strong>. Health checks are live
+          Free API Compass — a live health-checked directory of free APIs. Health checks are live
           pings from the server; a green badge means the API answered just now, not that it will
           always answer. Free-tier limits are quoted from public docs (December 2026) and can
           change — verify in the docs before you depend on them.

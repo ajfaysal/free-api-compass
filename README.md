@@ -1,8 +1,6 @@
 # Free API Compass
 
-**Find free APIs that are actually alive.** A live health-checked directory of free APIs for builders on a $0 budget.
-
-Built for the **AWS Amplify Your Ideas** hackathon (AWS Builder Center), category **#workplace-efficiency** — it helps developers and small teams get more done by finding the right free API in minutes instead of reading docs for hours.
+**Find free APIs that are actually alive.** A live health-checked directory of free APIs for builders on a $0 budget. It helps developers and small teams get more done by finding the right free API in minutes instead of reading docs for hours.
 
 ![Dashboard](public/screenshots/01-dashboard.png)
 ![Live check — 24 live](public/screenshots/02-live-check.png)
@@ -64,15 +62,6 @@ See [`docs/TEST_RESULTS.md`](docs/TEST_RESULTS.md) — live test run 2026-12-10:
 - A green badge means the API answered at check time. Free APIs go down, get rate-limited, and change their terms — **always verify the limit in the docs before you build on it**.
 - GitHub's unauthenticated tier is 60 requests/hour per IP; on a shared network that can already be exhausted, so the health check pings `/rate_limit` (which does not count against the quota) instead of a user profile.
 - NASA APOD was in the first catalogue draft and was **removed** after the health check caught it returning HTTP 503 on the shared public DEMO_KEY — the checker doing its job. It was replaced by Open Trivia DB. See `docs/TEST_RESULTS.md`.
-
-## Submission
-
-- Hackathon: AWS Amplify Your Ideas — https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas
-- Deadline: **15 January 2027, 11:59 PM PT** (16 January 2027, 07:59 UTC)
-- Category: **#workplace-efficiency**
-- Demo video: `demo-video.mp4` (under 3 minutes) — see `DEMO_SCRIPT.md`
-- Article: [`ARTICLE.md`](ARTICLE.md) (500+ words)
-- Submission checklist: [`SUBMISSION.md`](SUBMISSION.md)
 
 ## Author
 
