@@ -65,4 +65,4 @@ See [`docs/TEST_RESULTS.md`](docs/TEST_RESULTS.md) — live test run 2026-12-10:
 
 ## Author
 
-MD Faysal Howlader ([@0xFaysalAI](https://x.com/0xFaysalAI)) — Bangladesh. GitHub: [ajfaysal](https://github.com/ajfaysal).
+MD Faysal Howlader — GitHub: [ajfaysal](https://github.com/ajfaysal), X: [@0xFaysalAI](https://x.com/0xFaysalAI) — Bangladesh.
