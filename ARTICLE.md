@@ -1,6 +1,6 @@
 # Free API Compass: the free-API list that checks itself
 
-*By MD Faysal Howlader — built for the AWS Amplify Your Ideas hackathon, category #workplace-efficiency.*
+*By DevFaysal — built for the AWS Amplify Your Ideas hackathon, category #workplace-efficiency.*
 
 ## Overview
 
